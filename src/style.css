@@ -1,0 +1,93 @@
+/* src/style.css */
+
+/* Basic body + font */
+body {
+  background-color: #f5f6fa !important;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, "Noto Sans", "Liberation Sans", sans-serif;
+  color: #1f2937;
+  margin: 0;
+  padding: 0;
+}
+
+/* Layout helpers */
+.container-fluid {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* Sidebar */
+.sidebar {
+  background: #0b2948;
+  color: #151616;
+  min-height: 100vh;
+  padding-top: 1.5rem;
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 240px;
+  overflow-y: auto;
+  transition: left 0.25s ease;
+}
+
+.sidebar .nav-link {
+  color: rgba(17, 15, 15, 0.92);
+  padding: 10px 1rem;
+  border-radius: 6px;
+}
+
+.sidebar .nav-link:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+}
+
+/* content shifted when sidebar is present */
+.content {
+  margin-left: 0;
+  transition: margin-left 0.25s ease;
+  padding: 1.5rem;
+}
+
+/* desktop - content shifted to make room for sidebar */
+@media (min-width: 992px) {
+  .content {
+    margin-left: 240px;
+  }
+}
+
+/* Navbar */
+.navbar-brand {
+  color: #161616 !important;
+  font-weight: 700;
+}
+
+/* Cards and buttons */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 1px 6px rgba(16, 24, 40, 0.04);
+}
+
+/* Table small tweaks */
+.table th, .table td {
+  vertical-align: middle;
+}
+
+/* Badges for statuses */
+.badge-status {
+  padding: 0.45rem 0.6rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+}
+
+/* small responsive tweaks */
+@media (max-width: 576px) {
+  .sidebar { left: -260px; position: fixed; z-index: 1040; }
+  .content { margin-left: 0; padding: 1rem; }
+}
+
+/* Utility */
+.text-muted-small {
+  font-size: 0.85rem;
+  color: #6b7280;
+}
+

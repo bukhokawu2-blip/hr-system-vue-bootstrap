@@ -1,0 +1,94 @@
+/* GLOBAL */
+body {
+  background-color: #f4f6f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h3 {
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+/* NAVBAR */
+.navbar {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+/* SIDEBAR */
+.list-group-item {
+  border: none;
+  padding: 14px 18px;
+}
+
+.list-group-item a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+.list-group-item a.router-link-active {
+  color: #0d6efd;
+  font-weight: 600;
+}
+
+/* CARDS */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+/* TABLES */
+.table {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #f1f3f5;
+  font-weight: 600;
+}
+
+.table td,
+.table th {
+  vertical-align: middle;
+}
+
+/* BUTTONS */
+.btn {
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background-color: #0d6efd;
+}
+
+.btn-success {
+  background-color: #198754;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+}
+
+/* ALERTS */
+.alert {
+  border-radius: 10px;
+}
+/* Sidebar navigation improvements */
+.nav-link {
+  color: #495057 !important;
+  border-radius: 6px;
+  padding: 8px 12px;
+  transition: background-color 0.2s ease;
+}
+
+.nav-link:hover {
+  background-color: #e9ecef;
+}
+
+.router-link-active {
+  background-color: #dee2e6 !important;
+  font-weight: 500;
+}
